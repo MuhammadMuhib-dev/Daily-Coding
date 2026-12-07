@@ -1,0 +1,8 @@
+[
+  { "id": 1, "name": "Laptop Pro 15", "category": "Computers", "price": 1200 },
+  { "id": 2, "name": "Wireless Mouse", "category": "Accessories", "price": 25 },
+  { "id": 3, "name": "Mechanical Keyboard", "category": "Accessories", "price": 85 },
+  { "id": 4, "name": "Gaming Monitor 27\"", "category": "Displays", "price": 340 },
+  { "id": 5, "name": "Smartphone X", "category": "Phones", "price": 799 },
+  { "id": 6, "name": "Noise Cancelling Headphones", "category": "Audio", "price": 220 }
+]

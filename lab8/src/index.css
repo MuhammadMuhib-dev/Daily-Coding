@@ -1,0 +1,12 @@
+:root { font-family: system-ui, Arial, sans-serif; color: #1f2937; background: #f3f4f6; }
+body { margin: 0; }
+.navbar { display: flex; justify-content: space-between; align-items: center; background: #1e3a8a; padding: 12px 20px; }
+.navbar .links { display: flex; gap: 16px; }
+.navbar a { color: #cbd5e1; text-decoration: none; font-weight: 500; }
+.navbar a.active { color: #fff; border-bottom: 2px solid #fff; }
+.container { max-width: 640px; margin: 24px auto; background: #fff; padding: 20px 24px; border-radius: 10px; box-shadow: 0 1px 4px rgba(0,0,0,.1); }
+button { padding: 8px 14px; border: none; border-radius: 6px; background: #2563eb; color: #fff; font-size: 15px; cursor: pointer; }
+.navbar button { background: #dc2626; }
+.list { padding-left: 20px; }
+.loading { color: #6b7280; font-style: italic; }
+.error { color: #b91c1c; font-weight: 600; }
